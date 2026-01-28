@@ -1,0 +1,5 @@
+gene,sample1,sample2,sample3,mean_expression
+MYC,20,25,22,22.333333333333332
+EGFR,15,14,16,15.0
+TP53,10,12,11,11.0
+BRCA1,5,7,6,6.0
